@@ -1,0 +1,19 @@
+class BMW:
+    def color(self):
+        print("BMW has white color")
+
+    def cost(self):
+        print("BMW is for 5 million")
+
+class ferarri:
+    def color(self):
+        print("Ferarri has red color")
+    def cost(self):
+        print("Ferarri is for 10 million")
+
+car1 = BMW()
+car2 = ferarri()
+
+for car in (car1, car2):
+    car.color()
+    car.cost()
